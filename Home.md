@@ -4,7 +4,7 @@ ModBox is a Chrome extension that streamlines moderator workflows on Reddit. It 
 
 ## Quick Navigation
 
-- [Getting Started](Getting-Started.md) - Installation and initial setup
+- [Getting Started](Getting-Started) - Installation and initial setup
 - [Features Overview](Features.md) - Complete list of ModBox features
 - [Removal Reasons](Removal-Reasons.md) - Configure and use removal reasons
 - [Queue Bar](Queue-Bar.md) - Navigation and moderation queue tools
