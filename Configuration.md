@@ -57,7 +57,7 @@ They are ideal for:
 - standard replies to users
 - things that need to be repeated consistently
 
-[[Canned-Replies|Configuration guide]]
+[[Configuration guide|Canned-Replies]]
 
 ## Extension settings
 
