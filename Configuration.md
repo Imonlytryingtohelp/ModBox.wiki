@@ -57,7 +57,7 @@ They are ideal for:
 - standard replies to users
 - things that need to be repeated consistently
 
-[Configuration guide](Canned-Replies.md)
+[Configuration guide](https://github.com/Imonlytryingtohelp/ModBox/wiki/Troubleshooting)
 
 ## Extension settings
 

@@ -94,5 +94,5 @@ The format is:
 
 
 
-For more help, see [Troubleshooting](Troubleshooting.md).
+For more help, see [Troubleshooting](https://github.com/Imonlytryingtohelp/ModBox/wiki/Troubleshooting).
 
