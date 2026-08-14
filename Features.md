@@ -1,82 +1,151 @@
-# ModBox Features Overview
+# Features
 
-ModBox provides a comprehensive set of tools to streamline subreddit moderation. This page outlines all available features.
+ModBox adds a focused set of moderation tools directly into Reddit. The feature set is organized around the core moderation workflow: review item, decide action, apply reason, and move on quickly.
 
-## Core Features
+## Moderation Overlay
 
-### Removal Reasons and Templates
+The main overlay appears when you click the `MOD ACTIONS` button on a post or comment.
 
-Configure custom removal reason templates that moderators can quickly apply to posts and comments. Choose how the reason is sent (reply, private message, or both), add removal notes, and track removals.
+### Post and comment actions
+The overlay supports the most common moderation tasks:
 
-Learn more: [Removal Reasons](Removal-Reasons.md)
+- approve
+- remove
+- spam
+- set or change removal reason
+- edit usernote while acting
 
-### ModBox Queues box
+### User actions
+The user tab can be used for:
 
-A persistent toolbar showing your subreddit's moderation queue counts at a glance. Displays unmoderated, reported, modmail,and modqueue items. Includes quick links to each queue and bulk action tools.
+- ban or unban users
+- set or edit flair
+- apply templated ban messages
+- handle user-specific moderation tasks without navigating away
 
-Learn more: [Queue box](Queue-Bar.md)
+### Quick Actions
+Quick actions provide ready-made buttons for common moderator workflows. These are customizable per subreddit through wiki-driven configuration.
 
-### Comment Nuke
+### Playbooks
+Playbooks are multi-step workflows that can bundle several moderation actions together in one click. For example, a playbook may remove an item, add a usernote, ban a user, and send or prepare modmail in a single action.
 
-Bulk removal tool for comment threads. Remove a parent comment and all its replies in a single action with confirmation and notes.
+## Inline Action Pills
 
-Learn more: [Comment Nuke](Comment-Nuke.md)
+ModBox adds one-click buttons next to usernames and other relevant content.
 
-### Context Popup
+| Pill | Purpose |
+| --- | --- |
+| `N` | User notes editor |
+| `H` | User history * |
+| `P` | User profile view |
+| `R` | Comment nuke / reply-tree removal * |
+| `RC` | Repost Checker * |
+| `ML` | Modlog display |
 
-Right-click on any comment or post to open a moderation context menu. Quickly access usernotes, user history, modlog, removal tools, and ban actions without navigating away.
+\* enabled in `Extension Settings`
 
-Learn more: [Context Popup](Context-Popup.md)
+These buttons are designed to keep moderation context close to the relevant user or item.
 
-### Usernotes Integration
+## Queue Management
 
-View and add Toolbox compatible usernotes for users directly within the extension. Supports both legacy Toolbox wiki-based notes and Reddit's native modnotes (read-only) with automatic deduplication.
+ModBox includes queue management features that work on moderation listings and queue pages.
 
-Learn more: [Usernotes](Usernotes.md)
+### Queue bar features
+- list context and filters
+- item selection for bulk actions
+- approve/remove/spam across selected items
+- live queue counts and status feedback
+- modlog display under queue items
 
-### Canned Replies
+### Bulk moderation benefits
+This is useful for reviewing large amounts of content quickly and reducing repetitive clicks during a busy moderation session.
 
-Pre-written response templates for common messages. Quickly copy responses to clipboard for pasting in removal messages, modmail, or comments. Saved and stored per moderator. 
+## Usernotes
 
-Learn more: [Canned Replies](Canned-Replies.md)
+Usernotes are a major part of ModBox's feature set.
 
-## Secondary Features
+### Supported behavior
+- view existing notes
+- add notes with note types
+- edit or delete notes
+- work with Toolbox-compatible note formats
+- support native Reddit modnote reading in some contexts
 
-### Profile View
+This makes ModBox compatible with the common notes style used by many moderators and Toolbox-based setups.
 
-View a user's comment and post history without leaving Reddit. Filter by submission type, sort by new/top/controversial/hot, and see post metadata.
+## User History and Profile Views
 
-### Link Generator
+The user analysis tools help inform decision-making before acting on a user.
 
-Create special modbox:// links that trigger moderation actions when clicked. Useful for sharing ban action templates with other moderators.
+### User history
+The history popup can show:
 
-### Theme Support
+- account age
+- karma overview
+- post/comment patterns
+- top domains or subreddits
+- suspicious trend indicators
 
-ModBox respects your browser's dark/light theme preference and includes a theme selector to override system settings.
+### User profile
+The profile modal makes it easier to browse:
 
-### Update Checker
+- overview
+- recent posts
+- recent comments
 
-Automatic update checking with changelog display and notification system.
+without leaving the current moderation context.
 
-## Feature Availability
+## Removal Config
 
-Some features may not be fully implemented or available in all contexts:
+ModBox can read and save removal reasons from wiki pages, which allows subreddits to use custom structured categories.
 
-- **Modmail** - Currently in development, not yet fully functional
-- **Old Reddit vs New Reddit** - Most features work on both versions, though some visual styling may differ
-- **Mobile** - ModBox is designed for desktop browsers and may not work well on mobile
+Benefits include:
 
-## Browser Compatibility
+- standardized removal reasons across moderators
+- clearer records for moderation actions
+- support for Toolbox-compatible removal config layouts
 
-- Chrome/Chromium: Fully supported (version 88+)
-- Other browsers: Not currently supported
+## Canned Replies
 
-## Disabling Individual Features
+Canned replies provide quick reusable responses for comment or modmail flows.
 
-Some ModBox features can be toggled on or off:
+Typical uses:
 
-1. Open ModBox settings (through the extension toolbar icon)
-2. Find the feature you want to disable
-3. Toggle it off
-4. Click "save settings"
+- common removal explanations
+- standardized moderator/non-moderator messages
+- repeated replies without retyping the same text
 
+## Theme and UI Options
+
+ModBox supports a modern moderation interface with settings for:
+
+- light and dark mode
+- auto theme detection
+- queue bar layout behavior
+- notification preferences
+- display options for some panels
+
+## Repost Checker and Link Helpers
+
+Some extension modules also add supporting tools such as:
+
+- repost checking for content review
+- modbox link generation and link handling
+- update checking and release information
+- about page utilities
+
+These are optional but can improve workflow when used in moderation-heavy environments.
+
+## Toolbox Compatibility
+
+ModBox is designed to be compatible with Toolbox-based workflows. It supports:
+
+- Toolbox-style removal reason config
+- Toolbox-style usernotes
+- familiar button positioning and action patterns
+
+This compatibility is a key part of the project's design, especially for moderators already using existing Toolbox setups.
+
+---
+
+See also: [[Quick Start]], [[Configuration]], [[Using ModBox]]
