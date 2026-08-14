@@ -2,28 +2,27 @@
 
 Canned Replies are pre-written response templates that you can quickly copy and paste into modmail, removal messages, or comments. Useful for frequently-used responses to subreddit questions. These are stored and configured per moderator. 
 
-## Overview
-
-Replies are stored in a wiki page that all moderators can access.
 
 ## Setting Up Canned Replies
 
 ### Initial Configuration
 
 1. Go to a subreddit you moderate and have access to.
-2. Open the Queue Bar (if visible)
-3. Look for a "Canned Replies" button or access the feature through ModBox settings
-4. ModBox will automatically create the `modbox/cannedreplies` wiki page if needed
+2. Open the ModBox Queue Box.
+3. Click the Settings Cog then "Extension Settings"
+4. Find "Canned Replies" and provide a link to a wiki page that you have read/write access to. 
+5. Save settings and close the GUI.
 
-### Adding Canned Replies Through the GUI
+### Adding Canned Replies
 
-1. Access the Canned Replies editor (through Queue Bar or settings)
-2. Click "Add Reply"
-3. Enter:
+1. Access the Canned Replies GUI (Speech bubble icon in the ModBOx Queues box)
+2. Click "Edit"
+3. Click "Add Reply"
+4. Enter:
    - **Name** - Short identifier (appears in the menu)
    - **Text** - The full response text
-4. Click "Save"
-5. The reply is saved to your wiki page
+5. Click "Save"
+6. The reply is saved to your wiki page
 
 
 ## Using Canned Replies
@@ -57,10 +56,10 @@ Replies are stored in a wiki page that all moderators can access.
 
 ## Wiki Page Configuration
 
-Advanced moderators can manually edit the `modbox/cannedreplies` wiki page:
+Advanced moderators can manually edit the provided wiki page:
 
 1. Go to your subreddit wiki settings
-2. Find the `modbox/cannedreplies` page
+2. Find the wiki page you used in extension settings
 3. Edit the raw content directly
 
 The format is:
@@ -77,23 +76,12 @@ The format is:
 }
 ```
 
-Or as markdown with custom format - see ModBox documentation for schema details.
-
-## Accessing Canned Replies from Queue Box
-
-
-1. Look for a "Canned Replies" button or icon
-2. Click it to open the replies list
-3. Copy the reply you want
-4. Navigate to where you want to paste it
-5. Paste (Ctrl+V)
-
 
 ## Troubleshooting Canned Replies
 
 ### Replies not appearing
 
-- Check that the `cannedreplies` wiki page exists
+- Check that the wiki page exists
 - Reload the page
 - Verify you have permission to view/edit the page
 - Check the wiki page is in the correct JSON format
@@ -106,5 +94,5 @@ Or as markdown with custom format - see ModBox documentation for schema details.
 
 
 
-For more help, see [FAQ and Troubleshooting](FAQ-Troubleshooting.md).
+For more help, see [Troubleshooting](Troubleshooting.md).
 
