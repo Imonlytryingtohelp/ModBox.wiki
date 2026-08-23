@@ -10,28 +10,26 @@ The main overlay appears when you click the `MOD ACTIONS` button on a post or co
 The overlay supports the most common moderation tasks:
 
 - approve
-- remove
+- remove (with/without reason)
 - spam
-- set or change removal reason
-- edit usernote while acting
+- Add usernotes
 
 ### User actions
 The user tab can be used for:
 
 - ban or unban users
 - set or edit flair
-- apply templated ban messages
-- handle user-specific moderation tasks without navigating away
+
 
 ### Quick Actions
 Quick actions provide ready-made buttons for common moderator workflows. These are customizable per subreddit through wiki-driven configuration.
 
 ### Playbooks
-Playbooks are multi-step workflows that can bundle several moderation actions together in one click. For example, a playbook may remove an item, add a usernote, ban a user, and send or prepare modmail in a single action.
+Playbooks are multi-step workflows that can bundle several moderation actions together in one click. For example, a playbook may remove an item, add a usernote, ban a user, and send modmail in a single action.
 
 ## Inline Action Pills
 
-ModBox adds one-click buttons next to usernames and other relevant content.
+ModBox adds buttons next to usernames on posts and comments.
 
 | Pill | Purpose |
 | --- | --- |
@@ -46,9 +44,17 @@ ModBox adds one-click buttons next to usernames and other relevant content.
 
 These buttons are designed to keep moderation context close to the relevant user or item.
 
+^ See also: [[Pill Buttons]]
+
 ## Queue Management
 
 ModBox includes queue management features that work on moderation listings and queue pages.
+
+### ModBox Queues Box
+
+The ModBox Queues Box is a compact control panel for moving between moderation queues and keeping track of pending work. It shows queue counts, provides quick links to supported queues, and exposes controls for queue layout and settings.
+
+See [[Queues Box]] for a detailed guide.
 
 ### Queue bar features
 - list context and filters

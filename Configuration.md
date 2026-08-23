@@ -61,7 +61,7 @@ They are ideal for:
 
 ## Extension settings
 
-Some settings can be managed directly through the ModBox settings interface. These may include:
+Some settings can be managed directly through the ModBox settings interface. These include:
 
 - theme mode
 - queue behavior
@@ -70,6 +70,8 @@ Some settings can be managed directly through the ModBox settings interface. The
 - UI display preferences
 
 Access the settings UI from the ModBox queue box or the relevant panel in the extension.
+
+See [[Settings GUI]] for the complete settings-tab guide and save workflow.
 
 ## Toolbox compatibility
 

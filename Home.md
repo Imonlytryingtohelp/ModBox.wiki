@@ -19,31 +19,9 @@ This wiki is organized as a GitHub Wiki-friendly reference for the main features
 - [[Quick Start]]
 - [[Features]]
 - [[Using ModBox]]
+- [[Pill Buttons]]
 - [[Configuration]]
 - [[Troubleshooting]]
-
-## Typical ModBox Workflow
-
-1. Install the extension and confirm it loads on a moderated subreddit.
-2. Open the ModBox overlay from a post or comment.
-3. Choose a removal reason, add a usernote, or run a quick action.
-4. Use queue tools for bulk moderation across a list.
-5. Customize wiki-powered settings for your subreddit.
-
-## Common Wiki Pages
-
-ModBox looks for wiki content in a few standard pages. These are the defaults used by the extension:
-
-| Purpose | Wiki page |
-| --- | --- |
-| Removal reasons | `modbox/removalreasons` |
-| Quick actions | `modbox/quickactions` |
-| Playbooks | `modbox/playbooks` |
-| Canned replies | `modbox/cannedreplies` |
-| Extension settings | `modbox/extensionsettings` |
-| Toolbox compatibility | `toolbox` |
-
-If a page is not created, ModBox still works with its built-in defaults.
 
 ## Feature Summary
 
@@ -51,13 +29,16 @@ If a page is not created, ModBox still works with its built-in defaults.
 Use the overlay from the MOD ACTIONS button to approve, remove, spam, ban, flair, or take user actions without switching away from the item.
 
 ### Inline pills
-ModBox adds quick buttons such as:
+ModBox adds quick buttons next to usernames:
 
 - `N` for notes
-- `H` for history
+- `H` for history (Configured in extension settings)
 - `P` for profile
-- `R` for comment/thread nuke
+- `R` for comment/thread nuke (Configured in extension settings)
+- `RC` for repost checker
 - `ML` for modlog
+
+See [[Pill Buttons]] for the complete list and configuration steps.
 
 ### Queue tools
 The queue bar can be used to review items in modqueue, review filters, and apply batch actions.

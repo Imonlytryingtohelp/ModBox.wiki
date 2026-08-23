@@ -26,7 +26,7 @@ From the user actions section, moderators can:
 - ban a user temporarily or permanently depending on subreddit policy and available options
 - add a ban message
 - unban if needed
-- edit a user’s flair if the feature is enabled for the context
+- edit a user’s flair
 
 ## Adding usernotes while acting
 
@@ -82,17 +82,6 @@ Canned replies help with common moderator wording. They are most useful when the
 - warning text
 - compliance reminder
 - ban message or follow-up note
-
-## Best practice workflow
-
-A typical efficient moderation flow looks like this:
-
-1. Read the item
-2. Check the `H` or `P` panel if needed
-3. Choose the correct removal or approval action
-4. Add a note if appropriate
-5. Use a playbook for repeated multi-step moderation
-6. Use queue bulk tools for volume work
 
 ---
 

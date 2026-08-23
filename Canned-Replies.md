@@ -15,7 +15,7 @@ Canned Replies are pre-written response templates that you can quickly copy and 
 
 ### Adding Canned Replies
 
-1. Access the Canned Replies GUI (Speech bubble icon in the ModBOx Queues box)
+1. Access the Canned Replies GUI (Speech bubble icon in the ModBox Queues box)
 2. Click "Edit"
 3. Click "Add Reply"
 4. Enter:
@@ -29,11 +29,10 @@ Canned Replies are pre-written response templates that you can quickly copy and 
 
 ### Copying a Reply
 
-1. Open the Canned Replies selector (through Queue Box)
-2. Find the reply you want to use
-3. Click the reply
-4. The text is copied to your clipboard
-5. Paste it (Ctrl+V) into your modmail or comment
+1. Open the Canned Replies selector (through the Queues Box)
+2. Click the reply you want to use
+3. The text is copied to your clipboard
+4. Paste it (Ctrl+V) where needed
 
 
 ## Managing Canned Replies
@@ -92,7 +91,4 @@ The format is:
 - Try using the GUI editor instead of manual wiki editing
 - Check that the page is not locked by another admin
 
-
-
-For more help, see [Troubleshooting](https://github.com/Imonlytryingtohelp/ModBox/wiki/Troubleshooting).
 

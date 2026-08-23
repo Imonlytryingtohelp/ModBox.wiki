@@ -1,6 +1,6 @@
 # Comment Nuke
 
-Comment Nuke is a bulk removal tool for entire comment threads. Remove a parent comment and all its replies in a single action with optional usernotes and modmail.
+Comment Nuke is a bulk removal tool for entire comment threads. Remove a parent comment and all its replies in a single action.
 
 ## Overview
 
@@ -19,7 +19,7 @@ The tool provides:
 
 ## Enabling/Disabling Comment Nuke
 
-By default, Comment Nuke is enabled and adds an "R" button to all comments when you hover over them. To toggle it:
+By default, Comment Nuke is disabled. When enabled, it adds an "R" button to all comments when you hover over them. To toggle it:
 
 1. Open ModBox settings
 2. Find "Comment Nuke Button Enabled"
@@ -106,5 +106,5 @@ Removing many comments at once may cause brief page slowness. If you experience 
 - Change the setting described in "Distinguished Comments Option" above
 - Reload the page and try again
 
-For more help, see [FAQ and Troubleshooting](FAQ-Troubleshooting.md).
+For more help, see [Troubleshooting](Troubleshooting.md).
 

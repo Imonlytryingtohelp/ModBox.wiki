@@ -30,10 +30,9 @@ If nothing appears, reload the page and confirm that the subreddit is one where 
 2. Click the `MOD ACTIONS` control.
 3. Select the relevant tab:
    - Post / Comment Actions
-   - User Actions
    - Quick Actions
    - Playbooks
-   - Settings
+   - User Actions
 4. Choose the action you need.
 5. Confirm the action or apply a reason.
 
@@ -90,16 +89,6 @@ If your subreddit has wiki pages set up, ModBox can load:
 - extension settings
 
 This is optional. ModBox still works with built-in defaults when these pages are missing.
-
-## Recommended first workflow
-
-For new moderators, the best first steps are:
-
-1. Open a comment and test the `MOD ACTIONS` panel
-2. Remove an item with a reason and a usernote
-3. Open a username’s `H` or `N` panel
-4. Try the queue bar on a modqueue page
-5. Add a custom removal reason page if your mod team wants structured removal categories
 
 ---
 

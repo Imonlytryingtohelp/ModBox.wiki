@@ -78,7 +78,7 @@ This page covers the common issues moderators face when ModBox is installed or c
 - review the config for broken JSON or schema mismatch
 - reload the page after applying changes
 
-## Common moderation workflow checklist
+## Common moderation troubleshooting checklist
 
 Use this checklist when things look wrong:
 
