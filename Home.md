@@ -19,6 +19,7 @@ This wiki is organized as a GitHub Wiki-friendly reference for the main features
 - [[Quick Start]]
 - [[Features]]
 - [[Using ModBox]]
+- [[Removal Reasons]]
 - [[Pill Buttons]]
 - [[Configuration]]
 - [[Troubleshooting]]

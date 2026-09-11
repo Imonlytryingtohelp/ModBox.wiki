@@ -7,12 +7,15 @@ ModBox adds a focused set of moderation tools directly into Reddit. The feature 
 The main overlay appears when you click the `MOD ACTIONS` button on a post or comment.
 
 ### Post and comment actions
-The overlay supports the most common moderation tasks:
+
+This is where moderators choose removal reasons and apply the standard moderation actions for posts and comments.
 
 - approve
-- remove (with/without reason)
+- remove (with or without a configured reason)
 - spam
-- Add usernotes
+- add usernotes
+
+Removal reasons are configured in the ModBox settings UI and stored in the subreddit wiki, so moderators can keep a consistent set of rule-based responses without retyping the same wording each time. See [[Removal Reasons]] for the full guide.
 
 ### User actions
 The user tab can be used for:
@@ -110,6 +113,7 @@ Benefits include:
 - standardized removal reasons across moderators
 - clearer records for moderation actions
 - support for Toolbox-compatible removal config layouts
+- Default notes, and note-types, can be configured per reason and sub-reason. 
 
 ## Canned Replies
 

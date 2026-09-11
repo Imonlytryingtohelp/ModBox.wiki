@@ -28,6 +28,8 @@ This is helpful for:
 
 ModBox also supports Toolbox-style removal reason data layout compatibility.
 
+See [[Removal Reasons]] for a fuller explanation of what removal reasons are, what they can do, and how to set them up.
+
 ## Quick actions
 
 Quick actions are prebuilt buttons for recurring moderator tasks.
